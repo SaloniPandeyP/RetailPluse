@@ -1,0 +1,11 @@
+Product,Category,Unit_Price,Stock,Reorder_Level,Supplier,Warehouse
+Laptop,Electronics,55000,332,46,Supplier_2,WH-A
+Smartphone,Electronics,22000,480,27,Supplier_8,WH-A
+Headphones,Electronics,1800,381,29,Supplier_8,WH-C
+Office Chair,Furniture,6500,199,52,Supplier_5,WH-B
+Desk,Furniture,8500,477,50,Supplier_8,WH-A
+Shoes,Fashion,2500,283,55,Supplier_3,WH-B
+T-Shirt,Fashion,700,147,58,Supplier_9,WH-C
+Coffee Maker,Home Appliances,3200,500,28,Supplier_2,WH-B
+Mixer,Home Appliances,2800,445,46,Supplier_6,WH-C
+Notebook,Stationery,120,186,20,Supplier_5,WH-C
